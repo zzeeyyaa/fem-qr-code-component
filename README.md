@@ -37,7 +37,7 @@
   <article class="card">
     <img
       src="images/image-qr-code.png"
-      alt="QR code leading to Frontend Mentor"
+      alt="QR code linking to frontendmentor.io"
     />
     <div class="card-content">
       <h1>Improve your front-end skills by building projects</h1>
